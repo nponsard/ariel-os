@@ -62,12 +62,13 @@ memory-x = ["dep:ariel-os-nvm-layout", "ariel-os-nvm-layout?/memory-x"]
 
 embassy-boot-loader = ["embassy-boot"]
 embassy-boot-application = ["embassy-boot"]
-embassy-boot = []
-esp-device-update = ["esp-partition"]
+embassy-boot = ["device-update"]
+esp-device-update = ["device-update", "esp-partition"]
 esp-partition = [
   "dep:ariel-os-nvm-layout",
   "ariel-os-nvm-layout?/esp-partition",
 ]
+device-update = []
 
 # features needed for `cargo test`
 _test = []
