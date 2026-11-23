@@ -60,8 +60,9 @@ single-core = ["cortex-m/critical-section-single-core"]
 multi-core = ["embassy-rp/critical-section-impl"]
 memory-x = ["dep:ariel-os-nvm-layout", "ariel-os-nvm-layout?/memory-x"]
 
-embassy-boot-loader = []
-embassy-boot-application = []
+embassy-boot-loader = ["embassy-boot"]
+embassy-boot-application = ["embassy-boot"]
+embassy-boot = []
 esp-device-update = ["esp-partition"]
 esp-partition = [
   "dep:ariel-os-nvm-layout",
