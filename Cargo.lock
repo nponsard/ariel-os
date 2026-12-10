@@ -4070,6 +4070,7 @@ dependencies = [
  "ariel-os",
  "ariel-os-boards",
  "embedded-hal-async",
+ "heapless 0.9.3",
 ]
 
 [[package]]
